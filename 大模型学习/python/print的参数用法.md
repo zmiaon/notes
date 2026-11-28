@@ -7,3 +7,5 @@ print(*values, sep=' ', end='\n', file=sys.stdout, flush=False)
 | --- | --- | --- | --- |
 | end | '\\n' | 打印结尾补的字符 | 想同行输出：乘法表、进度条 |
 | flush | False | 立即清空缓冲区写到屏幕 | end 去掉换行后还要实时显示时 |
+
+- 使用技巧：字符串 * 数字，可以实现字符串成倍数重复输出
