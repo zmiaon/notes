@@ -7,7 +7,7 @@
 		{"id":"5e8b949adfb2ee27","x":176,"y":780,"width":240,"height":60,"type":"text","text":"拒答线（裸分 vs 0.62）\n（向量裸分，非融合分）"},
 		{"id":"940be2f457c633fe","x":258,"y":960,"width":75,"height":60,"type":"text","text":"api"},
 		{"id":"9eab56cd0b1c2e28","x":218,"y":1160,"width":160,"height":60,"type":"text","text":"next.js 前端"},
-		{"id":"ab73b69ad6f3f757","x":-560,"y":100,"width":200,"height":60,"type":"text","text":"100本物料"},
+		{"id":"ab73b69ad6f3f757","x":-560,"y":100,"width":200,"height":60,"type":"text","text":"100本语料"},
 		{"id":"3d520d388c2c661d","x":-260,"y":100,"width":250,"height":60,"type":"text","text":"切块（400/50）"},
 		{"id":"a3493b9385b11e40","x":160,"y":80,"width":250,"height":100,"type":"text","text":"Qwen嵌入（向量化，线上API/本地fastembed，同模型，漂移0.001）"}
 	],
