@@ -1,23 +1,26 @@
 {
 	"nodes":[
-		{"id":"ab73b69ad6f3f757","x":-440,"y":100,"width":200,"height":60,"type":"text","text":"100本物料"},
-		{"id":"3d520d388c2c661d","x":-140,"y":100,"width":250,"height":60,"type":"text","text":"切块（400/50）"},
-		{"id":"a3493b9385b11e40","x":160,"y":100,"width":250,"height":60,"type":"text","text":"Qwen嵌入（向量化）"},
 		{"id":"4e771b05c7901472","x":160,"y":280,"width":250,"height":60,"type":"text","text":"npy+meta对齐铁律"},
-		{"id":"bd52c3263c7e05a4","x":-160,"y":280,"width":250,"height":60,"type":"text","text":"向量点积检索（本地支持csr混合BM25）"},
-		{"id":"49c36a4fb8ed0c02","x":-400,"y":280,"width":165,"height":60,"type":"text","text":"整书合并检索分数"},
-		{"id":"5e8b949adfb2ee27","x":-400,"y":435,"width":240,"height":60,"type":"text","text":"拒答线（裸分 vs 0.62）"},
-		{"id":"9eab56cd0b1c2e28","x":160,"y":435,"width":160,"height":60,"type":"text","text":"next.js 前端"},
-		{"id":"940be2f457c633fe","x":-52,"y":435,"width":75,"height":60,"type":"text","text":"api"}
+		{"id":"bd52c3263c7e05a4","x":45,"y":420,"width":250,"height":100,"type":"text","text":"本地：纯向量混合BM25（CSR处理降低运行内存）"},
+		{"id":"72d1b27f74e394c9","x":340,"y":420,"width":210,"height":60,"type":"text","text":"线上ECS： 纯向量"},
+		{"id":"49c36a4fb8ed0c02","x":213,"y":600,"width":165,"height":60,"type":"text","text":"整书合并检索分数"},
+		{"id":"5e8b949adfb2ee27","x":176,"y":780,"width":240,"height":60,"type":"text","text":"拒答线（裸分 vs 0.62）\n（向量裸分，非融合分）"},
+		{"id":"940be2f457c633fe","x":258,"y":960,"width":75,"height":60,"type":"text","text":"api"},
+		{"id":"9eab56cd0b1c2e28","x":218,"y":1160,"width":160,"height":60,"type":"text","text":"next.js 前端"},
+		{"id":"ab73b69ad6f3f757","x":-560,"y":100,"width":200,"height":60,"type":"text","text":"100本物料"},
+		{"id":"3d520d388c2c661d","x":-260,"y":100,"width":250,"height":60,"type":"text","text":"切块（400/50）"},
+		{"id":"a3493b9385b11e40","x":160,"y":80,"width":250,"height":100,"type":"text","text":"Qwen嵌入（向量化，线上API/本地fastembed，同模型，漂移0.001）"}
 	],
 	"edges":[
 		{"id":"fbc817f34a211d74","fromNode":"ab73b69ad6f3f757","fromSide":"right","toNode":"3d520d388c2c661d","toSide":"left"},
 		{"id":"c49df45d77b4fc4f","fromNode":"3d520d388c2c661d","fromSide":"right","toNode":"a3493b9385b11e40","toSide":"left"},
 		{"id":"2bd1418e679d2f59","fromNode":"a3493b9385b11e40","fromSide":"bottom","toNode":"4e771b05c7901472","toSide":"top"},
-		{"id":"393d5643f3b3f2b1","fromNode":"4e771b05c7901472","fromSide":"left","toNode":"bd52c3263c7e05a4","toSide":"right"},
-		{"id":"815cb84578652d9f","fromNode":"bd52c3263c7e05a4","fromSide":"left","toNode":"49c36a4fb8ed0c02","toSide":"right"},
+		{"id":"393d5643f3b3f2b1","fromNode":"4e771b05c7901472","fromSide":"bottom","toNode":"bd52c3263c7e05a4","toSide":"top"},
+		{"id":"815cb84578652d9f","fromNode":"bd52c3263c7e05a4","fromSide":"bottom","toNode":"49c36a4fb8ed0c02","toSide":"top"},
 		{"id":"04c9a2850abf59f5","fromNode":"49c36a4fb8ed0c02","fromSide":"bottom","toNode":"5e8b949adfb2ee27","toSide":"top"},
-		{"id":"2b5279932e6f7889","fromNode":"5e8b949adfb2ee27","fromSide":"right","toNode":"940be2f457c633fe","toSide":"left"},
-		{"id":"b80baf1266cb247c","fromNode":"940be2f457c633fe","fromSide":"right","toNode":"9eab56cd0b1c2e28","toSide":"left"}
+		{"id":"2b5279932e6f7889","fromNode":"5e8b949adfb2ee27","fromSide":"bottom","toNode":"940be2f457c633fe","toSide":"top"},
+		{"id":"b80baf1266cb247c","fromNode":"940be2f457c633fe","fromSide":"bottom","toNode":"9eab56cd0b1c2e28","toSide":"top"},
+		{"id":"3dc3c72666dd36f8","fromNode":"4e771b05c7901472","fromSide":"bottom","toNode":"72d1b27f74e394c9","toSide":"top"},
+		{"id":"a84e52ccceaa161a","fromNode":"72d1b27f74e394c9","fromSide":"bottom","toNode":"49c36a4fb8ed0c02","toSide":"top"}
 	]
 }
