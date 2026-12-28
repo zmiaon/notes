@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"a3493b9385b11e40","x":160,"y":100,"width":250,"height":60,"type":"text","text":""},
+		{"id":"ab73b69ad6f3f757","x":-360,"y":100,"width":120,"height":60,"type":"text","text":"raw.txt(100本)"},
+		{"id":"3d520d388c2c661d","x":-140,"y":100,"width":250,"height":60,"type":"text","text":"切块状态机（400/50）章节+条目边界"}
+	],
+	"edges":[
+		{"id":"fbc817f34a211d74","fromNode":"ab73b69ad6f3f757","fromSide":"right","toNode":"3d520d388c2c661d","toSide":"left"}
+	]
+}
